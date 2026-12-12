@@ -1,0 +1,622 @@
+[
+  {
+    "source": "/privacy-policy/",
+    "destination": "/politica-de-privacidad/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/hola-hablamos/",
+    "destination": "/sobre-nosotros/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/conceptos/por-que-usar-una-mochila-de-hidratacion/",
+    "destination": "/usos/como-ajustar-la-mochila-de-hidratacion-para-mayor-comodidad/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/conceptos/que-es-una-mochila-de-hidratacion/",
+    "destination": "/guias/como-elegir-mochila-de-hidratacion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/conceptos/como-elegir-la-mochila-de-hidratacion-adecuada/",
+    "destination": "/guias/como-elegir-mochila-de-hidratacion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/conceptos/como-funciona-una-mochila-de-hidratacion/",
+    "destination": "/tecnologia/como-funciona-una-mochila-de-hidratacion/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/conceptos/que-capacidad-debe-tener-una-mochila-de-hidratacion/",
+    "destination": "/guias/capacidad-mochila-hidratacion-1-5l-2l-3l/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/conceptos/beneficios-de-usar-una-mochila-de-hidratacion/",
+    "destination": "/usos/como-ajustar-la-mochila-de-hidratacion-para-mayor-comodidad/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/conceptos/es-necesario-usar-una-mochila-de-hidratacion-en-senderismo/",
+    "destination": "/actividades/mochilas-de-hidratacion-para-senderismo/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/conceptos/comparativa-de-mochilas-de-hidratacion/",
+    "destination": "/guias/como-elegir-mochila-de-hidratacion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/conceptos/como-preparar-una-mochila-de-hidratacion-para-una-carrera/",
+    "destination": "/actividades/mochilas-de-hidratacion-para-correr/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/conceptos/tipos-de-mochilas-de-hidratacion/",
+    "destination": "/guias/como-elegir-mochila-de-hidratacion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/conceptos/ventajas-de-las-mochilas-de-hidratacion-para-deportistas/",
+    "destination": "/actividades/mochilas-de-hidratacion-para-trail-running/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/conceptos/diferencias-entre-mochilas-de-hidratacion-y-botellas-de-agua/",
+    "destination": "/guias/mochila-de-hidratacion-vs-botella-de-agua/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/conceptos/marcas-populares-de-mochilas-de-hidratacion/",
+    "destination": "/guias/mejores-marcas-mochilas-de-hidratacion/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/conceptos/accesorios-esenciales-para-mochilas-de-hidratacion/",
+    "destination": "/guias/accesorios-mochilas-de-hidratacion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/conceptos/como-guardar-una-mochila-de-hidratacion-correctamente/",
+    "destination": "/usos/consejos-para-almacenar-una-mochila-de-hidratacion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/conceptos/que-caracteristicas-buscar-en-una-mochila-de-hidratacion/",
+    "destination": "/guias/como-elegir-mochila-de-hidratacion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/conceptos/evolucion-de-las-mochilas-de-hidratacion-en-el-tiempo/",
+    "destination": "/guias/historia-mochilas-de-hidratacion/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/conceptos/mochilas-de-hidratacion-vs-rinoneras-de-hidratacion/",
+    "destination": "/rinoneras-y-cinturones/mochila-vs-rinonera-de-hidratacion/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/conceptos/que-llevar-en-una-mochila-de-hidratacion/",
+    "destination": "/guias/que-llevar-en-una-mochila-de-hidratacion/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/conceptos/historia-de-las-mochilas-de-hidratacion/",
+    "destination": "/guias/historia-mochilas-de-hidratacion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/conceptos/innovaciones-recientes-en-mochilas-de-hidratacion/",
+    "destination": "/tecnologia/como-funciona-una-mochila-de-hidratacion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/conceptos/como-saber-si-una-mochila-de-hidratacion-es-de-buena-calidad/",
+    "destination": "/guias/como-elegir-mochila-de-hidratacion/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/conceptos/cuidados-basicos-para-una-mochila-de-hidratacion/",
+    "destination": "/usos/como-ajustar-la-mochila-de-hidratacion-para-mayor-comodidad/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/usos/como-usar-una-mochila-de-hidratacion-correctamente/",
+    "destination": "/usos/como-ajustar-la-mochila-de-hidratacion-para-mayor-comodidad/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/usos/que-hacer-si-tu-mochila-de-hidratacion-se-dana/",
+    "destination": "/usos/como-reparar-una-mochila-de-hidratacion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/usos/como-usar-una-mochila-de-hidratacion-correctamente-2/",
+    "destination": "/usos/como-ajustar-la-mochila-de-hidratacion-para-mayor-comodidad/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/usos/que-liquidos-se-pueden-usar-en-una-mochila-de-hidratacion/",
+    "destination": "/usos/es-seguro-usar-bebidas-energeticas-en-la-mochila-de-hidratacion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/usos/tips-para-mantener-tu-mochila-de-hidratacion-en-buen-estado/",
+    "destination": "/usos/como-ajustar-la-mochila-de-hidratacion-para-mayor-comodidad/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/usos/cuanto-tiempo-dura-una-bolsa-de-hidratacion/",
+    "destination": "/usos/cuando-reemplazar-la-bolsa-de-hidratacion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/usos/que-detergentes-usar-para-limpiar-la-mochila-de-hidratacion/",
+    "destination": "/usos/como-limpiar-la-bolsa-de-hidratacion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/usos/como-evitar-fugas-en-la-mochila-de-hidratacion/",
+    "destination": "/usos/tips-para-evitar-derrames-en-la-mochila-de-hidratacion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/usos/como-desmontar-y-montar-una-mochila-de-hidratacion/",
+    "destination": "/usos/como-ajustar-la-mochila-de-hidratacion-para-mayor-comodidad/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/actividades/mochilas-de-hidratacion-para-aventuras-al-aire-libre/",
+    "destination": "/guias/como-elegir-mochila-de-hidratacion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/actividades/mochilas-de-hidratacion-para-caminatas-largas/",
+    "destination": "/actividades/mochilas-de-hidratacion-para-senderismo/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/disenos-ergonomicos-en-mochilas-de-hidratacion/",
+    "destination": "/usos/como-ajustar-la-mochila-de-hidratacion-para-mayor-comodidad/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/que-es-una-mochila-de-hidratacion-modular/",
+    "destination": "/tecnologia/como-funciona-una-mochila-de-hidratacion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/como-funcionan-las-mochilas-de-hidratacion-con-aislamiento-termico/",
+    "destination": "/tecnologia/mochilas-de-hidratacion-termicas/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/curiosidades/innovaciones-en-valvulas-y-boquillas-de-hidratacion/",
+    "destination": "/tecnologia/valvulas-de-mordida-y-succion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/materiales-utilizados-en-mochilas-de-hidratacion-de-alta-calidad/",
+    "destination": "/tecnologia/materiales-libres-de-bpa-en-bolsas-de-hidratacion/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/curiosidades/como-integran-las-mochilas-de-hidratacion-la-tecnologia-gps/",
+    "destination": "/tecnologia/mochilas-de-hidratacion-con-porta-gps-y-seguridad/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/curiosidades/tecnologias-avanzadas-en-mochilas-de-hidratacion/",
+    "destination": "/tecnologia/como-funciona-una-mochila-de-hidratacion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/mochilas-de-hidratacion-con-sistemas-de-filtrado/",
+    "destination": "/filtrado-y-potabilizacion/mochilas-de-hidratacion-con-filtro-potabilizador/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/curiosidades/mochilas-de-hidratacion-con-compartimentos-especiales/",
+    "destination": "/guias/mochilas-de-hidratacion-con-compartimentos/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/como-afectan-los-diferentes-materiales-al-rendimiento-de-la-mochila/",
+    "destination": "/tecnologia/materiales-libres-de-bpa-en-bolsas-de-hidratacion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/personalizacion-de-mochilas-de-hidratacion/",
+    "destination": "/guias/accesorios-mochilas-de-hidratacion/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/curiosidades/como-afectan-las-condiciones-climaticas-a-las-mochilas-de-hidratacion/",
+    "destination": "/tecnologia/mochilas-de-hidratacion-termicas/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/analisis-de-durabilidad-de-mochilas-de-hidratacion/",
+    "destination": "/usos/cuando-reemplazar-la-bolsa-de-hidratacion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/sistemas-de-hidratacion-manos-libres/",
+    "destination": "/tecnologia/como-funciona-una-mochila-de-hidratacion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/que-es-una-mochila-de-hidratacion-de-presion-negativa/",
+    "destination": "/tecnologia/sistemas-de-hidratacion-presurizados/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/curiosidades/desempeno-de-mochilas-de-hidratacion-en-altitudes-extremas/",
+    "destination": "/actividades/mochilas-de-hidratacion-para-deportes-extremos/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/analisis-de-mochilas-de-hidratacion-para-atletas-de-elite/",
+    "destination": "/actividades/mochilas-de-hidratacion-para-trail-running/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/que-mochilas-de-hidratacion-ofrecen-mejor-ventilacion/",
+    "destination": "/tecnologia/mochilas-de-hidratacion-con-mejor-ventilacion/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/curiosidades/como-elegir-una-mochila-de-hidratacion-para-condiciones-extremas/",
+    "destination": "/actividades/mochilas-de-hidratacion-para-deportes-extremos/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/integracion-de-luces-y-reflectores-en-mochilas-de-hidratacion/",
+    "destination": "/guias/accesorios-mochilas-de-hidratacion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/impacto-de-las-mochilas-de-hidratacion-en-el-rendimiento-deportivo/",
+    "destination": "/actividades/mochilas-de-hidratacion-para-trail-running/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/curiosidades/comparativa-de-mochilas-de-hidratacion-con-diferentes-sistemas-de-sujecion/",
+    "destination": "/usos/como-ajustar-la-mochila-de-hidratacion-para-mayor-comodidad/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/resenas/paquete-de-hidratacion-kuyou-la-mejor-mochila-de-hidratacion-para-tus-aventuras/",
+    "destination": "/resenas/mochila-hidratacion-kuyou/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/resenas/vibrelli-hydration-pack-la-mejor-mochila-de-hidratacion-para-tus-aventuras/",
+    "destination": "/resenas/vibrelli-hydration-pack/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/resenas/descubre-la-teton-sports-trailrunner-la-mejor-mochila-de-hidratacion-para-tus-aventuras/",
+    "destination": "/resenas/teton-sports-trailrunner/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/resenas/descubre-la-marchway-tactical-molle-la-mejor-mochila-de-hidratacion-para-tus-aventuras/",
+    "destination": "/resenas/marchway-tactical-molle/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/resenas/descubre-la-water-buffalo-la-mejor-mochila-de-hidratacion-para-tus-aventuras/",
+    "destination": "/resenas/mochila-hidratacion-water-buffalo/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/resenas/descubre-la-mochila-de-hidratacion-mubasel-gear-la-companera-perfecta-para-tus-aventuras/",
+    "destination": "/resenas/mochila-hidratacion-mubasel-gear/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/actividades-y-usos-especificos/ventajas-de-usar-mochilas-de-hidratacion-para-ciclismo-de-montana-en-tus-salidas-al-aire-libre/",
+    "destination": "/ciclismo-mtb/mochilas-de-hidratacion-mtb/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/guias/errores-comunes-al-comprar-mochilas-de-hidratacion-para-senderismo-y-como-evitarlos/",
+    "destination": "/actividades/mochilas-de-hidratacion-para-senderismo/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/guias/comparativa-completa-entre-distintos-modelos-de-mochilas-de-hidratacion-para-senderismo/",
+    "destination": "/actividades/mochilas-de-hidratacion-para-senderismo/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/guias/que-caracteristicas-debe-tener-una-buena-mochilas-de-hidratacion-para-ciclismo/",
+    "destination": "/actividades/mochilas-de-hidratacion-para-ciclismo/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/guias/comparativa-completa-entre-distintos-modelos-de-mochilas-de-hidratacion-para-ciclismo/",
+    "destination": "/actividades/mochilas-de-hidratacion-para-ciclismo/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/mantenimiento-y-limpieza/mantenimiento-recomendado-para-limpiar-la-bolsa-de-hidratacion-tras-cada-salida/",
+    "destination": "/usos/como-limpiar-la-bolsa-de-hidratacion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/guias/que-tener-en-cuenta-al-comprar-mochilas-de-hidratacion-para-ciclismo-para-aventuras-al-aire-libre/",
+    "destination": "/actividades/mochilas-de-hidratacion-para-ciclismo/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/mantenimiento-y-limpieza/metodos-rapidos-y-efectivos-para-limpiar-la-bolsa-de-hidratacion-en-casa/",
+    "destination": "/usos/como-limpiar-la-bolsa-de-hidratacion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/actividades-y-usos-especificos/como-usar-correctamente-mochilas-de-hidratacion-para-ciclismo-de-montana-para-mantenerte-hidratado/",
+    "destination": "/ciclismo-mtb/mochilas-de-hidratacion-mtb/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/actividades-y-usos-especificos/guia-completa-para-elegir-mochilas-para-trail-running-de-larga-distancia-segun-tus-necesidades/",
+    "destination": "/actividades/mochilas-de-hidratacion-para-trail-running/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/actividades-y-usos-especificos/ventajas-de-usar-mochilas-para-trail-running-de-larga-distancia-en-tus-salidas-al-aire-libre/",
+    "destination": "/actividades/mochilas-de-hidratacion-para-trail-running/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/guias/errores-comunes-al-comprar-mochilas-de-hidratacion-para-maratones-y-como-evitarlos/",
+    "destination": "/actividades/mochilas-de-hidratacion-para-maratones/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/tecnologia/errores-comunes-al-no-entender-valvula-de-mordida-en-mochilas-de-hidratacion-antes-de-comprar/",
+    "destination": "/tecnologia/valvulas-de-mordida-y-succion/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/guias/opiniones-reales-de-usuarios-sobre-mochilas-de-hidratacion-para-maratones-recomendadas/",
+    "destination": "/actividades/mochilas-de-hidratacion-para-maratones/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/actividades-y-usos-especificos/comparativa-de-modelos-populares-de-mochilas-para-trail-running-de-larga-distancia/",
+    "destination": "/actividades/mochilas-de-hidratacion-para-trail-running/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/actividades-y-usos-especificos/errores-comunes-al-elegir-mochilas-para-trail-running-de-larga-distancia-y-como-evitarlos/",
+    "destination": "/actividades/mochilas-de-hidratacion-para-trail-running/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/guias/errores-comunes-al-comprar-mochilas-de-hidratacion-con-bolsa-termica-y-como-evitarlos/",
+    "destination": "/tecnologia/mochilas-de-hidratacion-termicas/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/mantenimiento-y-limpieza/consejos-practicos-para-lavar-mochilas-de-hidratacion-correctamente-de-forma-segura/",
+    "destination": "/usos/como-limpiar-la-bolsa-de-hidratacion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/actividades-y-usos-especificos/donde-comprar-mochilas-para-trail-running-de-larga-distancia-con-buena-relacion-calidad-precio/",
+    "destination": "/actividades/mochilas-de-hidratacion-para-trail-running/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/tecnologia/funciones-clave-relacionadas-con-valvula-de-mordida-en-mochilas-de-hidratacion-en-mochilas-actuales/",
+    "destination": "/tecnologia/valvulas-de-mordida-y-succion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/actividades-y-usos-especificos/como-usar-correctamente-mochilas-para-trail-running-de-larga-distancia-para-mantenerte-hidratado/",
+    "destination": "/actividades/mochilas-de-hidratacion-para-trail-running/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/guias/errores-comunes-al-comprar-mochilas-con-compartimentos-adicionales-y-como-evitarlos/",
+    "destination": "/guias/mochilas-de-hidratacion-con-compartimentos/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/guias/consejos-practicos-para-elegir-mochilas-con-compartimentos-adicionales-ideal-para-ti/",
+    "destination": "/guias/mochilas-de-hidratacion-con-compartimentos/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/actividades-y-usos-especificos/que-considerar-al-comprar-mochilas-para-excursionistas-principiantes-especializada/",
+    "destination": "/actividades/mochilas-de-hidratacion-para-senderismo/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/guias/que-tener-en-cuenta-al-comprar-mochilas-con-compartimentos-adicionales-para-aventuras-al-aire-libre/",
+    "destination": "/guias/mochilas-de-hidratacion-con-compartimentos/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/mantenimiento-y-limpieza/metodos-rapidos-y-efectivos-para-lavar-mochilas-de-hidratacion-correctamente-en-casa/",
+    "destination": "/usos/como-limpiar-la-bolsa-de-hidratacion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/guias/cuales-son-las-ventajas-de-las-mochilas-con-compartimentos-adicionales-con-diseno-ergonomico/",
+    "destination": "/usos/como-ajustar-la-mochila-de-hidratacion-para-mayor-comodidad/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/tecnologia/guia-completa-sobre-sistemas-de-hidratacion-termicos-para-mochilas-en-el-mercado-actual/",
+    "destination": "/tecnologia/mochilas-de-hidratacion-termicas/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/guias/comparativa-completa-entre-distintos-modelos-de-comparativas-de-mochilas-1-5l-y-3l/",
+    "destination": "/guias/capacidad-mochila-hidratacion-1-5l-2l-3l/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/mantenimiento-y-limpieza/como-prolongar-la-vida-util-al-secar-bien-la-vejiga-de-hidratacion-regularmente/",
+    "destination": "/usos/como-secar-una-mochila-de-hidratacion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/guias/opiniones-reales-de-usuarios-sobre-comparativas-de-mochilas-1-5l-y-3l-recomendadas/",
+    "destination": "/guias/capacidad-mochila-hidratacion-1-5l-2l-3l/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/guias/top-recomendaciones-de-expertos-sobre-comparativas-de-mochilas-1-5l-y-3l/",
+    "destination": "/guias/capacidad-mochila-hidratacion-1-5l-2l-3l/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/mantenimiento-y-limpieza/mantenimiento-recomendado-para-secar-bien-la-vejiga-de-hidratacion-tras-cada-salida/",
+    "destination": "/usos/como-secar-una-mochila-de-hidratacion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/mantenimiento-y-limpieza/por-que-es-importante-secar-bien-la-vejiga-de-hidratacion-despues-de-cada-aventura/",
+    "destination": "/usos/como-secar-una-mochila-de-hidratacion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/tecnologia/funciones-clave-relacionadas-con-sistemas-de-hidratacion-termicos-para-mochilas-en-mochilas-actuales/",
+    "destination": "/tecnologia/mochilas-de-hidratacion-termicas/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/guias/como-saber-si-una-mochilas-con-valvula-de-succion-eficiente-es-adecuada-para-tu-actividad/",
+    "destination": "/tecnologia/valvulas-de-mordida-y-succion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/tecnologia/caracteristicas-poco-conocidas-sobre-sistemas-de-hidratacion-termicos-para-mochilas-y-su-utilidad/",
+    "destination": "/tecnologia/mochilas-de-hidratacion-termicas/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/actividades-y-usos-especificos/errores-comunes-al-elegir-mochilas-para-motocross-y-deportes-extremos-y-como-evitarlos/",
+    "destination": "/actividades/mochilas-de-hidratacion-motocross-enduro/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/tecnologia/cual-es-la-diferencia-entre-los-modelos-con-y-sin-sistemas-de-hidratacion-termicos-para-mochilas/",
+    "destination": "/tecnologia/mochilas-de-hidratacion-termicas/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/mantenimiento-y-limpieza/guia-completa-para-desinfectar-mochilas-de-hidratacion-sin-danar-los-materiales/",
+    "destination": "/usos/como-desinfectar-una-mochila-de-hidratacion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/guias/que-caracteristicas-debe-tener-una-buena-mochilas-ligeras-para-correr-largas-distancias/",
+    "destination": "/actividades/mochilas-de-hidratacion-para-correr/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/mantenimiento-y-limpieza/consejos-practicos-para-desinfectar-mochilas-de-hidratacion-de-forma-segura/",
+    "destination": "/usos/como-desinfectar-una-mochila-de-hidratacion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/mantenimiento-y-limpieza/cada-cuanto-debes-realizar-desinfectar-mochilas-de-hidratacion-en-tu-equipo/",
+    "destination": "/usos/como-desinfectar-una-mochila-de-hidratacion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/guias/errores-comunes-al-comprar-mochilas-de-hidratacion-con-sistema-antivaho-y-como-evitarlos/",
+    "destination": "/tecnologia/mochilas-de-hidratacion-termicas/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/tecnologia/todo-lo-que-debes-saber-sobre-vejiga-de-hidratacion-vs-botella-extraible-y-sus-beneficios/",
+    "destination": "/guias/mochila-de-hidratacion-vs-botella-de-agua/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/mantenimiento-y-limpieza/por-que-es-importante-desinfectar-mochilas-de-hidratacion-despues-de-cada-aventura/",
+    "destination": "/usos/como-desinfectar-una-mochila-de-hidratacion/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/guias/top-recomendaciones-de-expertos-sobre-mochilas-resistentes-para-actividades-extremas/",
+    "destination": "/actividades/mochilas-de-hidratacion-para-deportes-extremos/",
+    "reason": "merge_301"
+  },
+  {
+    "source": "/actividades-y-usos-especificos/comparativa-de-modelos-populares-de-mochilas-con-espacio-para-casco-de-ciclismo/",
+    "destination": "/ciclismo-mtb/mochilas-hidratacion-con-porta-casco/",
+    "reason": "change_url_301"
+  },
+  {
+    "source": "/category/actividades/",
+    "destination": "/actividades/",
+    "reason": "legacy_wp_category"
+  },
+  {
+    "source": "/category/actividades-y-usos-especificos/",
+    "destination": "/actividades/",
+    "reason": "legacy_wp_category"
+  },
+  {
+    "source": "/category/usos/",
+    "destination": "/usos/",
+    "reason": "legacy_wp_category"
+  },
+  {
+    "source": "/category/mantenimiento-y-limpieza/",
+    "destination": "/usos/",
+    "reason": "legacy_wp_category"
+  },
+  {
+    "source": "/category/guias/",
+    "destination": "/guias/",
+    "reason": "legacy_wp_category"
+  },
+  {
+    "source": "/category/conceptos/",
+    "destination": "/guias/",
+    "reason": "legacy_wp_category"
+  },
+  {
+    "source": "/category/tecnologia/",
+    "destination": "/tecnologia/",
+    "reason": "legacy_wp_category"
+  },
+  {
+    "source": "/category/curiosidades/",
+    "destination": "/tecnologia/",
+    "reason": "legacy_wp_category"
+  },
+  {
+    "source": "/category/resenas/",
+    "destination": "/resenas/",
+    "reason": "legacy_wp_category"
+  },
+  {
+    "source": "/category/uncategorized/",
+    "destination": "/",
+    "reason": "legacy_wp_category"
+  },
+  {
+    "source": "/category/guias/page/:page/",
+    "destination": "/guias/",
+    "reason": "legacy_wp_cat_page"
+  },
+  {
+    "source": "/category/:slug/page/:page/",
+    "destination": "/actividades/",
+    "reason": "legacy_wp_cat_page_generic"
+  }
+]

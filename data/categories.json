@@ -1,0 +1,110 @@
+[
+  {
+    "slug": "actividades",
+    "name": "Mochilas por Deporte y Actividad",
+    "short": "Trekking, senderismo, esquí, escalada, kayak, caza, emergencias y outdoor",
+    "intro": "Comparativas y guías de mochilas de hidratación diseñadas para cada disciplina outdoor: senderismo, alta montaña, kayak, caza, motociclismo, festivales y trabajo de campo.",
+    "order": 1,
+    "color": "cyan",
+    "icon": "mountain"
+  },
+  {
+    "slug": "chalecos-trail",
+    "name": "Chalecos de Hidratación y Trail Running",
+    "short": "Chalecos 5L, 8L, 10L y 12L sin rebote para ultra, maratón y montaña",
+    "intro": "Análisis técnico de chalecos de hidratación ergonómicos por distancia (10K, media maratón, 50K y 100K), ajuste pectoral, portabastones y soft flasks frontales.",
+    "order": 2,
+    "color": "lime",
+    "icon": "trail"
+  },
+  {
+    "slug": "ciclismo-mtb",
+    "name": "Mochilas Ciclismo, MTB y Enduro",
+    "short": "MTB, enduro con protector dorsal CE, gravel, e-MTB y arnés sin rebote",
+    "intro": "Equipamiento de hidratación para ciclistas de montaña, enduro, gravel y carretera: mochilas con espaldera ventilada, protector certificado CE, porta-casco y centro de gravedad bajo.",
+    "order": 3,
+    "color": "blue",
+    "icon": "bike"
+  },
+  {
+    "slug": "bolsas-y-reservorios",
+    "name": "Bolsas de Agua y Reservorios",
+    "short": "Bladders TPU 1.5L, 2L, 2.5L y 3L libres de BPA, tubos térmicos y repuestos",
+    "intro": "Guías técnicas sobre bolsas de hidratación universales, cierres deslizantes frente a rosca, desconexión rápida Quick Link, tubos aislados y válvulas de repuesto.",
+    "order": 4,
+    "color": "cyan",
+    "icon": "drop"
+  },
+  {
+    "slug": "soft-flasks-y-botellas",
+    "name": "Soft Flasks y Botellas Térmicas",
+    "short": "Soft flasks 250–600 ml, bidones térmicos acero 18/8 y botellas plegables TPU",
+    "intro": "Selección y pruebas de soft flasks con pajita o boquilla de alto flujo, botellas isotérmicas de doble pared y bidones deportivos libres de BPA/PVC.",
+    "order": 5,
+    "color": "blue",
+    "icon": "flask"
+  },
+  {
+    "slug": "rinoneras-y-cinturones",
+    "name": "Riñoneras y Cinturones de Hidratación",
+    "short": "Riñoneras lumbares MTB 1.5L, cinturones tubulares running y portadorsales",
+    "intro": "Alternativas ligeras y transpirables para espalda libre: riñoneras de hidratación con depósito horizontal para MTB y cinturones de maratón sin rebotes.",
+    "order": 6,
+    "color": "lime",
+    "icon": "belt"
+  },
+  {
+    "slug": "filtrado-y-potabilizacion",
+    "name": "Filtros de Agua y Potabilización",
+    "short": "Filtros en línea para mochila, Sawyer, Katadyn BeFree, LifeStraw y pastillas",
+    "intro": "Sistemas de potabilización portátil de 0.1–0.2 micras compatibles con bolsas y soft flasks: filtros en línea, gravedad para campamento y protocolos contra patógenos.",
+    "order": 7,
+    "color": "cyan",
+    "icon": "filter"
+  },
+  {
+    "slug": "electrolitos-y-hidratacion",
+    "name": "Electrolitos y Estrategia de Hidratación",
+    "short": "Sodio, potasio, tasa de sudoración, isotónicos aptos para bolsa y calor",
+    "intro": "Protocolos prácticos de reposición hídrica y sales minerales según tasa de sudoración, temperatura exterior y altitud, evitando residuos pegajosos en el depósito.",
+    "order": 8,
+    "color": "lime",
+    "icon": "bolt"
+  },
+  {
+    "slug": "resenas",
+    "name": "Reseñas y Comparativas de Marcas",
+    "short": "CamelBak, Osprey, Salomon, USWE, Nathan, Deuter, Evoc, Hydrapak y más",
+    "intro": "Pruebas detalladas y duelos cara a cara entre los modelos más vendidos de hidratación deportiva en Amazon, evaluando materiales, peso real, flujo y durabilidad.",
+    "order": 9,
+    "color": "blue",
+    "icon": "star"
+  },
+  {
+    "slug": "usos",
+    "name": "Limpieza, Mantenimiento y Reparación",
+    "short": "Desinfección sin moho, eliminar sabor a plástico, secado y reparación de fugas",
+    "intro": "Manuales paso a paso para limpiar bolsas, mangueras y boquillas, prevenir hongos, eliminar el sabor a plástico, reparar pinchazos y evitar congelación en invierno.",
+    "order": 10,
+    "color": "cyan",
+    "icon": "wrench"
+  },
+  {
+    "slug": "guias",
+    "name": "Guías de Compra y Capacidad",
+    "short": "Cómo elegir 1.5L vs 2L vs 3L, qué llevar en ruta, tallaje de torso y accesorios",
+    "intro": "Guías esenciales para acertar con tu primera o próxima mochila de hidratación: litros de agua frente a carga total, ergonomía del arnés y checklists completos.",
+    "order": 11,
+    "color": "blue",
+    "icon": "compass"
+  },
+  {
+    "slug": "tecnologia",
+    "name": "Tecnología, Materiales y Componentes",
+    "short": "Aislamiento térmico, válvulas de mordida, TPU libre de BPA y ventilación dorsal",
+    "intro": "Ingeniería aplicada a los sistemas de hidratación: polímeros seguros TPU/PEVA, mallas dorsales suspendidas, sistemas presurizados, válvulas antifugas y gestión térmica.",
+    "order": 12,
+    "color": "lime",
+    "icon": "cpu"
+  }
+]

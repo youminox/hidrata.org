@@ -1,0 +1,249 @@
+@import "tailwindcss";
+
+/* ===== Tokens Hidrata.org — Alpine Outdoor & Sports Hydration (prunex1.com motion system) ===== */
+:root {
+  --hydro-blue: #0084c7;
+  --hydro-deep: #005f94;
+  --trail-lime: #7ac92b;
+  --trail-lime-deep: #5ca216;
+  --slate-ink: #0e1e2a;
+  --slate-ink-2: #08131c;
+  --glacier-sky: #edf7fc;
+  --mint-tint: #f2fbe8;
+  --line: #d6e6f0;
+  --muted: #546978;
+  --display: var(--font-outfit), "Outfit", system-ui, sans-serif;
+  --body: var(--font-inter), "Inter", system-ui, -apple-system, sans-serif;
+  --wrap: 1200px;
+}
+
+@theme inline {
+  --color-hydro: #0084c7;
+  --color-hydrodeep: #005f94;
+  --color-traillime: #7ac92b;
+  --color-slateink: #0e1e2a;
+  --color-slateink2: #08131c;
+  --color-glacier: #edf7fc;
+  --font-display: var(--font-outfit), "Outfit", system-ui, sans-serif;
+  --font-sans: var(--font-inter), "Inter", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 84px;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    margin: 0;
+    font-family: var(--body);
+    color: var(--slate-ink);
+    background: #ffffff;
+    line-height: 1.68;
+    overflow-x: hidden;
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--display);
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+  }
+  .wrap {
+    width: 100%;
+    max-width: var(--wrap);
+    margin: 0 auto;
+    padding-left: clamp(18px, 4vw, 32px);
+    padding-right: clamp(18px, 4vw, 32px);
+  }
+  :focus-visible {
+    outline: 3px solid var(--trail-lime);
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-family: var(--display);
+    font-size: 0.74rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--hydro-deep);
+    background: var(--glacier-sky);
+    border: 1px solid #c5e2f3;
+    border-radius: 999px;
+    padding: 0.32rem 0.85rem;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    font-family: var(--display);
+    font-weight: 700;
+    padding: 0.85rem 1.5rem;
+    border-radius: 999px;
+    transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease, color 0.18s ease;
+    text-decoration: none;
+    white-space: nowrap;
+    cursor: pointer;
+  }
+  .btn:active {
+    transform: scale(0.98);
+  }
+  .btn-hydro {
+    color: #fff;
+    background: linear-gradient(135deg, var(--hydro-blue) 0%, var(--hydro-deep) 100%);
+    box-shadow: 0 14px 28px -12px rgba(0, 132, 199, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+  }
+  .btn-hydro:hover {
+    box-shadow: 0 18px 34px -12px rgba(0, 132, 199, 0.85);
+    transform: translateY(-1px);
+  }
+  .btn-lime {
+    color: #102504;
+    background: linear-gradient(135deg, #a6e35c 0%, var(--trail-lime) 100%);
+    box-shadow: 0 14px 28px -12px rgba(122, 201, 43, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  }
+  .btn-lime:hover {
+    transform: translateY(-1px);
+  }
+  .btn-ghost {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    backdrop-filter: blur(8px);
+  }
+  .btn-ghost:hover {
+    background: rgba(255, 255, 255, 0.16);
+  }
+
+  /* Pointer spotlight & 60fps reveal effects from prunex1.com */
+  .spot {
+    position: relative;
+    overflow: hidden;
+  }
+  .spot::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: radial-gradient(360px circle at var(--mx, 50%) var(--my, 50%), rgba(0, 132, 199, 0.09), transparent 65%);
+    opacity: 0;
+    transition: opacity 0.25s ease;
+  }
+  .spot:hover::after {
+    opacity: 1;
+  }
+
+  [data-reveal] {
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  [data-reveal].is-in {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .split {
+    opacity: 0;
+    transform: translateY(14px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+  }
+  .split.is-in {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* Editorial Article Prose */
+  .prose-hidrata h2 {
+    margin-top: 2.35rem;
+    margin-bottom: 0.85rem;
+    font-size: clamp(1.4rem, 2.2vw, 1.8rem);
+    font-weight: 800;
+    color: var(--slate-ink);
+    padding-bottom: 0.4rem;
+    border-bottom: 2px solid var(--glacier-sky);
+  }
+  .prose-hidrata h3 {
+    margin-top: 1.65rem;
+    margin-bottom: 0.65rem;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--hydro-deep);
+  }
+  .prose-hidrata p {
+    margin-top: 0.9rem;
+    margin-bottom: 1rem;
+    color: #1f3444;
+    font-size: 1.03rem;
+    line-height: 1.76;
+  }
+  .prose-hidrata ul, .prose-hidrata ol {
+    margin: 1rem 0 1.25rem 1.35rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+    color: #1f3444;
+  }
+  .prose-hidrata ul {
+    list-style: disc;
+  }
+  .prose-hidrata ol {
+    list-style: decimal;
+  }
+  .prose-hidrata a {
+    color: var(--hydro-deep);
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-color: rgba(0, 132, 199, 0.35);
+    text-underline-offset: 3px;
+  }
+  .prose-hidrata a:hover {
+    color: var(--hydro-blue);
+    text-decoration-color: var(--hydro-blue);
+  }
+  .prose-hidrata .table-wrap {
+    margin: 1.5rem 0;
+    overflow-x: auto;
+    border-radius: 16px;
+    border: 1px solid var(--line);
+    box-shadow: 0 8px 24px -18px rgba(14, 30, 42, 0.25);
+  }
+  .prose-hidrata table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+    text-align: left;
+  }
+  .prose-hidrata thead {
+    background: var(--slate-ink);
+    color: #ffffff;
+  }
+  .prose-hidrata th {
+    padding: 0.85rem 1rem;
+    font-family: var(--display);
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .prose-hidrata td {
+    padding: 0.8rem 1rem;
+    border-top: 1px solid var(--line);
+    color: #1e3342;
+    vertical-align: top;
+  }
+  .prose-hidrata tbody tr:nth-child(even) {
+    background: #f8fbfd;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal], .split {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
