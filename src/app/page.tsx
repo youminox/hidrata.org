@@ -130,11 +130,12 @@ export default function HomePage() {
               </p>
               <div className="mt-4 space-y-2.5">
                 {[
-                  { t: "Cómo reparar una mochila de hidratación", h: "/usos/como-reparar-una-mochila-de-hidratacion/", tag: "Mantenimiento" },
-                  { t: "Quitar el sabor a plástico de la bolsa de agua", h: "/usos/como-eliminar-el-sabor-plastico-de-la-bolsa-de-hidratacion/", tag: "Limpieza" },
-                  { t: "Mejores mochilas de hidratación para trekking", h: "/actividades/mochilas-de-hidratacion-para-trekking/", tag: "Comparativa" },
-                  { t: "Mejores mochilas de hidratación para MTB", h: "/ciclismo-mtb/mochilas-de-hidratacion-mtb/", tag: "Ciclismo" },
-                  { t: "Cómo secar la mochila por dentro sin moho", h: "/usos/como-secar-una-mochila-de-hidratacion/", tag: "Higiene" },
+                  { t: "Cómo reparar una mochila de hidratación", h: "/usos/como-reparar-una-mochila-de-hidratacion/", tag: "Reparación" },
+                  { t: "Quitar el sabor a plástico del CamelBak y bolsa", h: "/usos/como-eliminar-el-sabor-plastico-de-la-bolsa-de-hidratacion/", tag: "Limpieza" },
+                  { t: "Mejores mochilas de hidratación para trekking", h: "/actividades/mochilas-de-hidratacion-para-trekking/", tag: "Top Trekking" },
+                  { t: "Mejores mochilas para campamentos y acampada", h: "/actividades/mochilas-de-hidratacion-para-campamentos/", tag: "Acampada 3L" },
+                  { t: "Qué llevar en una mochila de hidratación", h: "/guias/que-llevar-en-una-mochila-de-hidratacion/", tag: "Checklist" },
+                  { t: "Cómo secar y colgar la mochila sin moho", h: "/usos/como-secar-una-mochila-de-hidratacion/", tag: "Higiene" },
                 ].map((item) => (
                   <Link
                     key={item.h}
@@ -280,6 +281,48 @@ export default function HomePage() {
             {sportGuides.map((a) => (
               <ArticleCard key={a.path} article={a} categoryName="Mochilas por Deporte" />
             ))}
+          </div>
+
+          {/* Direct 1-click internal links to Top GSC Striking-Distance Pillar Guides */}
+          <div className="mt-14 rounded-3xl border border-[var(--line)] bg-[#f7fbfd] p-6 sm:p-8" data-reveal>
+            <div className="flex flex-wrap items-end justify-between gap-4">
+              <div>
+                <span className="eyebrow">Guías más consultadas</span>
+                <h2 className="mt-2 font-display text-2xl font-extrabold text-[var(--slate-ink)] sm:text-3xl">
+                  Manuales y comparativas imprescindibles
+                </h2>
+              </div>
+              <Link href="/guias/" className="text-sm font-bold text-[#005f94] hover:underline">
+                Explorar todas las guías →
+              </Link>
+            </div>
+            <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              {[
+                { title: "Mochilas de hidratación para deportes extremos", href: "/actividades/mochilas-de-hidratacion-para-deportes-extremos/", badge: "Deportes extremos" },
+                { title: "Mochilas y chalecos para trail running", href: "/actividades/mochilas-de-hidratacion-para-trail-running/", badge: "Trail Running" },
+                { title: "Cómo limpiar y lavar una bolsa de hidratación", href: "/usos/como-limpiar-la-bolsa-de-hidratacion/", badge: "Limpieza" },
+                { title: "Mochila de hidratación KUYOU 2L: análisis", href: "/resenas/mochila-hidratacion-kuyou/", badge: "Reseña" },
+                { title: "Mubasel Gear Hydration Backpack 2L: test térmico", href: "/resenas/mochila-hidratacion-mubasel-gear/", badge: "Reseña" },
+                { title: "Mochilas de hidratación para caza (2L y 3L)", href: "/actividades/mochilas-de-hidratacion-para-caza/", badge: "Caza y campo" },
+                { title: "Mochilas de hidratación para emergencias 72h", href: "/actividades/mochilas-de-hidratacion-para-emergencias/", badge: "Emergencias" },
+                { title: "Mochila vs. riñonera de hidratación", href: "/rinoneras-y-cinturones/mochila-vs-rinonera-de-hidratacion/", badge: "Comparativa" },
+                { title: "Evitar fugas y derrames en tu mochila", href: "/usos/tips-para-evitar-derrames-en-la-mochila-de-hidratacion/", badge: "Fugas" },
+                { title: "Historia y evolución de las mochilas de hidratación", href: "/guias/historia-mochilas-de-hidratacion/", badge: "Historia" },
+                { title: "Mejores mochilas de hidratación MTB sin rebote", href: "/ciclismo-mtb/mochilas-de-hidratacion-mtb/", badge: "MTB" },
+                { title: "Calculadora de hidratación y litros por hora", href: "/calculadora-hidratacion/", badge: "Herramienta" },
+              ].map((g) => (
+                <Link
+                  key={g.href}
+                  href={g.href}
+                  className="flex items-center justify-between gap-3 rounded-2xl border border-[var(--line)] bg-white px-4 py-3 text-sm font-bold text-[var(--slate-ink)] transition hover:border-[#0084c7] hover:text-[#0084c7]"
+                >
+                  <span>{g.title}</span>
+                  <span className="shrink-0 rounded-full bg-[#edf7fc] px-2.5 py-0.5 text-[11px] font-extrabold text-[#005f94]">
+                    {g.badge}
+                  </span>
+                </Link>
+              ))}
+            </div>
           </div>
         </section>
 

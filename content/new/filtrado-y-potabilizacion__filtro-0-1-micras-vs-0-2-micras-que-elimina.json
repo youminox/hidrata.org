@@ -9,12 +9,12 @@
   "path": "/filtrado-y-potabilizacion/filtro-0-1-micras-vs-0-2-micras-que-elimina/",
   "title": "0.1 micras vs. 0.2 micras: qué bacterias y protozoos bloquea cada filtro (y qué pasa con virus)",
   "seoTitle": "Tamaño de poro y patógenos",
-  "metaDescription": "Guía práctica sobre filtro 0.1 vs 0.2 micras bacterias protozoos: protocolo técnico paso a paso, tabla de parámetros reales, errores a evitar y equipamiento recomendado.",
+  "metaDescription": "Guía práctica de 0.1 micras vs. 0.2 micras: qué bacterias y protozoos bloquea: protocolo paso a paso, capacidades recomendadas, mantenimiento y respuestas.",
   "primaryKeyword": "filtro 0.1 vs 0.2 micras bacterias protozoos",
   "datePublished": "2026-12-12",
   "dateModified": "2026-12-12",
   "image": null,
-  "quickAnswer": "Resolver tamaño de poro y patógenos con rigor técnico exige adaptar volumen de agua, materiales y mantenimiento a la exigencia real de tu actividad (Caudal de 0.8 a 3.0 L/min · vida útil de 1,000 L a 375,000 L según membrana). Aplicando los rangos de la tabla de referencia inferior y cuidando el tamaño de poro (bacterias/protozoos vs virus), facilidad de retrolavado (backflush) y protección contra heladas, evitarás fallos en ruta, malos sabores y desgaste prematuro del equipo.",
+  "quickAnswer": "En cualquier disciplina outdoor, 0.1 micras vs. 0.2 micras: qué bacterias y protozoos bloquea cada filtro (y qué pasa con virus) exige parámetros medibles aplicados directamente a tamaño de poro y patógenos y tabla técnica rápida para ajustar capacidad, temperatura o frecuencia sin conjeturas. Sigue el protocolo técnico y la tabla de valores para evitar fugas, rebotes y degradación prematura del reservorio.",
   "keyPoints": [
     "Parámetros medibles aplicados directamente a tamaño de poro y patógenos.",
     "Tabla técnica rápida para ajustar capacidad, temperatura o frecuencia sin conjeturas.",
@@ -108,6 +108,6 @@
       "a": "Si tus salidas superan los 2.5–3 litros estimados y existen arroyos o fuentes naturales en el recorrido, combinar una bolsa de 2 L con un filtro de fibra hueca de 0.1 micras (~80 g) ahorra más de 1 kg de peso en la espalda."
     }
   ],
-  "words": 1211,
-  "readingMinutes": 6
+  "words": 968,
+  "readingMinutes": 5
 }

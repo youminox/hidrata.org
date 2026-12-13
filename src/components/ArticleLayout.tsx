@@ -6,10 +6,18 @@ import Breadcrumbs, { JsonLd } from "@/components/Breadcrumbs";
 import ReadingProgress from "@/components/ReadingProgress";
 import ClientEffects from "@/components/ClientEffects";
 import AmazonAffiliateBox from "@/components/AmazonAffiliateBox";
+import AdSenseSlot from "@/components/AdSenseSlot";
 import ArticleCard from "@/components/ArticleCard";
 import OpenChatButton from "@/components/OpenChatButton";
 import type { ArticleDoc, ArticleIndexEntry, Category } from "@/lib/content";
-import { LEGAL_OWNER, SITE_NAME, SITE_URL } from "@/lib/site";
+import {
+  ADSENSE_SLOT_DISPLAY,
+  ADSENSE_SLOT_IN_ARTICLE,
+  LEGAL_OWNER,
+  OG_DEFAULT_IMAGE,
+  SITE_NAME,
+  SITE_URL,
+} from "@/lib/site";
 
 function formatEsDate(iso: string) {
   try {
@@ -53,16 +61,12 @@ export default function ArticleLayout({
       author: { "@id": `${SITE_URL}/#author` },
       publisher: { "@id": `${SITE_URL}/#org` },
       articleSection: category.name,
-      ...(hasImage && article.image
-        ? {
-            image: {
-              "@type": "ImageObject",
-              url: `${SITE_URL}${article.image.src}`,
-              width: article.image.width || 1200,
-              height: article.image.height || 675,
-            },
-          }
-        : {}),
+      image: {
+        "@type": "ImageObject",
+        url: `${SITE_URL}${hasImage && article.image ? article.image.src : OG_DEFAULT_IMAGE}`,
+        width: (hasImage && article.image?.width) || 1200,
+        height: (hasImage && article.image?.height) || 675,
+      },
     },
   ];
 
@@ -244,6 +248,9 @@ export default function ArticleLayout({
                 <AmazonAffiliateBox products={[article.products[0]]} variant="inline" />
               )}
 
+              {/* Real AdSense In-Article Unit (5970091293) in high Active-View reading zone */}
+              {published && <AdSenseSlot slot={ADSENSE_SLOT_IN_ARTICLE} variant="in-article" />}
+
               {/* Editorial HTML Body */}
               <div
                 className="prose-hidrata"
@@ -262,6 +269,9 @@ export default function ArticleLayout({
                   }
                 />
               )}
+
+              {/* Real AdSense Responsive Display Unit (5366266691) before FAQs */}
+              {published && <AdSenseSlot slot={ADSENSE_SLOT_DISPLAY} variant="display" />}
 
               {/* Collapsible FAQs */}
               {article.faqs && article.faqs.length > 0 && (

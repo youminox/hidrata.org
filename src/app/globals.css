@@ -247,3 +247,8 @@
     transition: none !important;
   }
 }
+
+/* Collapse unfilled AdSense units cleanly (CLS = 0, zero empty boxes) */
+ins.adsbygoogle[data-ad-status="unfilled"] {
+  display: none !important;
+}

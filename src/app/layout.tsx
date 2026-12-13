@@ -1,7 +1,16 @@
 import type { Metadata } from "next";
 import { Inter, Outfit } from "next/font/google";
 import "./globals.css";
-import { ADSENSE_CLIENT, LEGAL_EMAIL, LEGAL_OWNER, SITE_LANG, SITE_NAME, SITE_TAGLINE, SITE_URL } from "@/lib/site";
+import {
+  ADSENSE_CLIENT,
+  LEGAL_EMAIL,
+  LEGAL_OWNER,
+  OG_DEFAULT_IMAGE,
+  SITE_LANG,
+  SITE_NAME,
+  SITE_TAGLINE,
+  SITE_URL,
+} from "@/lib/site";
 import ChatWidgetLoader from "@/components/ChatWidgetLoader";
 
 const outfit = Outfit({
@@ -22,7 +31,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
     default: `${SITE_NAME} — Mochilas de Hidratación, Chalecos Trail, Bolsas TPU y Filtros Outdoor`,
-    template: `%s | ${SITE_NAME}`,
+    template: "%s",
   },
   description: SITE_TAGLINE,
   openGraph: {
@@ -32,10 +41,31 @@ export const metadata: Metadata = {
     siteName: SITE_NAME,
     title: `${SITE_NAME} — Equipamiento Técnico de Hidratación Deportiva y Outdoor`,
     description: SITE_TAGLINE,
+    images: [
+      {
+        url: `${SITE_URL}${OG_DEFAULT_IMAGE}`,
+        width: 1200,
+        height: 675,
+        alt: `${SITE_NAME} — Mochilas de Hidratación, Chalecos Trail y Equipamiento Outdoor`,
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${SITE_NAME} — Equipamiento Técnico de Hidratación Deportiva y Outdoor`,
+    description: SITE_TAGLINE,
+    images: [`${SITE_URL}${OG_DEFAULT_IMAGE}`],
   },
   robots: {
     index: true,
     follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
   },
 };
 
@@ -76,6 +106,15 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           async
           src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`}
           crossOrigin="anonymous"
+        />
+        <script
+          async
+          src="https://fundingchoicesmessages.google.com/i/pub-1070738569472471?ers=1"
+        />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(){function signalGooglefcPresent(){if(!window.frames['googlefcPresent']){if(document.body){var i=document.createElement('iframe');i.style.cssText='width:0;height:0;border:none;z-index:-1000;left:-1000px;top:-1000px;display:none;';i.name='googlefcPresent';document.body.appendChild(i);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();`,
+          }}
         />
         <script
           type="application/ld+json"

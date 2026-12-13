@@ -8,7 +8,7 @@ import {
   getRelatedArticles,
   isArticlePublished,
 } from "@/lib/content";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { formatPageTitle, OG_DEFAULT_IMAGE, SITE_NAME, SITE_URL } from "@/lib/site";
 
 export const revalidate = 86400;
 export const dynamicParams = true;
@@ -31,34 +31,50 @@ export async function generateMetadata({
 
   const published = isArticlePublished(article);
   const canonical = `${SITE_URL}${article.path}`;
+  const pageTitle = formatPageTitle(article.seoTitle || article.title);
+  const ogImageUrl = `${SITE_URL}${article.image?.src || OG_DEFAULT_IMAGE}`;
+  const ogImageAlt = article.image?.alt || article.title;
 
   return {
-    title: article.seoTitle || article.title,
+    title: pageTitle,
     description: article.metaDescription,
     alternates: { canonical },
     robots: published
-      ? { index: true, follow: true }
+      ? {
+          index: true,
+          follow: true,
+          googleBot: {
+            index: true,
+            follow: true,
+            "max-image-preview": "large",
+            "max-snippet": -1,
+            "max-video-preview": -1,
+          },
+        }
       : { index: false, follow: true },
     openGraph: {
       type: "article",
+      locale: "es_ES",
       url: canonical,
-      title: article.seoTitle || article.title,
+      title: pageTitle,
       description: article.metaDescription,
       siteName: SITE_NAME,
       publishedTime: article.seoStatus === "vault" ? article.releaseAt : article.datePublished,
       modifiedTime: article.seoStatus === "vault" ? article.releaseAt : article.dateModified,
-      ...(article.image
-        ? {
-            images: [
-              {
-                url: `${SITE_URL}${article.image.src}`,
-                width: 1200,
-                height: 675,
-                alt: article.image.alt,
-              },
-            ],
-          }
-        : {}),
+      images: [
+        {
+          url: ogImageUrl,
+          width: article.image?.width || 1200,
+          height: article.image?.height || 675,
+          alt: ogImageAlt,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: pageTitle,
+      description: article.metaDescription,
+      images: [ogImageUrl],
     },
   };
 }

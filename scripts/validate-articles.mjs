@@ -71,6 +71,15 @@ for (const { abs, src, doc } of all) {
   if (seenPaths.has(doc.path)) errors.push(`${tag}: duplicate path`);
   seenPaths.add(doc.path);
 
+  const stCheck = String(doc.seoTitle || doc.title || "");
+  const mdCheck = String(doc.metaDescription || "");
+  if (stCheck.includes("...")) errors.push(`${tag}: seoTitle contains truncated "..."`);
+  if (/\bde \d\.\)/.test(mdCheck)) errors.push(`${tag}: metaDescription contains truncated decimal`);
+  if (seenSeoTitles.has(stCheck)) errors.push(`${tag}: duplicate seoTitle`);
+  seenSeoTitles.add(stCheck);
+  if (seenDescs.has(mdCheck)) errors.push(`${tag}: duplicate metaDescription`);
+  seenDescs.add(mdCheck);
+
   const prodText = (doc.products || [])
     .map((p) => `${p.name} ${p.summary || ""} ${(p.pros || []).join(" ")} ${(p.cons || []).join(" ")}`)
     .join(" ");
@@ -86,13 +95,13 @@ for (const { abs, src, doc } of all) {
     if (lowPlain.includes(c)) errors.push(`${tag}: contains banned cliché "${c}"`);
   }
 
+  if (src === "wp") {
+    if (wordCount < 900) errors.push(`${tag}: WP article words=${wordCount} < 900`);
+  }
+
   if (src === "new") {
     if (seenTitles.has(doc.title)) errors.push(`${tag}: duplicate title`);
     seenTitles.add(doc.title);
-    if (seenSeoTitles.has(doc.seoTitle)) errors.push(`${tag}: duplicate seoTitle`);
-    seenSeoTitles.add(doc.seoTitle);
-    if (seenDescs.has(doc.metaDescription)) errors.push(`${tag}: duplicate metaDescription`);
-    seenDescs.add(doc.metaDescription);
 
     if (doc.type === "transactional") {
       newTrans++;

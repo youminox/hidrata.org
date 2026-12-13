@@ -7,7 +7,7 @@ import ArticleCard from "@/components/ArticleCard";
 import Pagination from "@/components/Pagination";
 import ClientEffects from "@/components/ClientEffects";
 import { getCategory, getCategoryPageSlice } from "@/lib/content";
-import { SITE_URL } from "@/lib/site";
+import { formatPageTitle, OG_DEFAULT_IMAGE, SITE_NAME, SITE_URL } from "@/lib/site";
 
 export const revalidate = 86400;
 export const dynamicParams = true;
@@ -22,11 +22,38 @@ export async function generateMetadata({
   const num = parseInt(page, 10);
   if (!cat || !Number.isFinite(num) || num < 2) return {};
   const url = `${SITE_URL}/${cat.slug}/page/${num}/`;
+  const pageTitle = formatPageTitle(`${cat.name} — Página ${num}`);
+  const ogImageUrl = `${SITE_URL}${OG_DEFAULT_IMAGE}`;
   return {
-    title: `${cat.name} — Página ${num}`,
+    title: pageTitle,
     description: `${cat.intro} (Página ${num})`,
     alternates: { canonical: url },
-    robots: { index: true, follow: true },
+    robots: {
+      index: true,
+      follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        "max-image-preview": "large",
+        "max-snippet": -1,
+        "max-video-preview": -1,
+      },
+    },
+    openGraph: {
+      type: "website",
+      locale: "es_ES",
+      url,
+      siteName: SITE_NAME,
+      title: pageTitle,
+      description: `${cat.intro} (Página ${num})`,
+      images: [{ url: ogImageUrl, width: 1200, height: 675, alt: cat.name }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: pageTitle,
+      description: `${cat.intro} (Página ${num})`,
+      images: [ogImageUrl],
+    },
   };
 }
 

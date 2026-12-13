@@ -12,7 +12,7 @@ import {
   getCategory,
   getCategoryPageSlice,
 } from "@/lib/content";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { formatPageTitle, OG_DEFAULT_IMAGE, SITE_NAME, SITE_URL } from "@/lib/site";
 
 export const revalidate = 86400;
 export const dynamicParams = true;
@@ -30,15 +30,26 @@ export async function generateMetadata({
   const cat = getCategory(categoria);
   if (!cat) return {};
   const url = `${SITE_URL}/${cat.slug}/`;
+  const pageTitle = formatPageTitle(`${cat.name}: Comparativas y Guías`);
+  const ogImageUrl = `${SITE_URL}${OG_DEFAULT_IMAGE}`;
   return {
-    title: `${cat.name}: Comparativas y Guías Técnicas`,
+    title: pageTitle,
     description: cat.intro,
     alternates: { canonical: url },
     openGraph: {
       type: "website",
+      locale: "es_ES",
       url,
-      title: `${cat.name} | ${SITE_NAME}`,
+      siteName: SITE_NAME,
+      title: pageTitle,
       description: cat.intro,
+      images: [{ url: ogImageUrl, width: 1200, height: 675, alt: cat.name }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: pageTitle,
+      description: cat.intro,
+      images: [ogImageUrl],
     },
   };
 }
