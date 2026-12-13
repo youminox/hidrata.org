@@ -71,6 +71,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang={SITE_LANG} className={`${outfit.variable} ${inter.variable}`}>
       <head>
+        <meta name="google-adsense-account" content={ADSENSE_CLIENT} />
         <script
           async
           src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`}
