@@ -93,7 +93,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         "@type": "Person",
         "@id": `${SITE_URL}/#author`,
         name: LEGAL_OWNER,
-        url: `${SITE_URL}/sobre-nosotros/`,
+        alternateName: "Charlie Lingan",
+        url: `${SITE_URL}/carlos-eden-lingan-borja/`,
       },
     ],
   };

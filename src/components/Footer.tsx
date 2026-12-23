@@ -14,10 +14,8 @@ export default function Footer() {
               Guías técnicas independientes, comparativas de mochilas y chalecos de hidratación,
               limpieza sin moho, filtros portátiles y estrategia de electrolitos para trail, MTB y montaña.
             </p>
-            <p className="mt-4 text-xs text-white/50">
-              Titular: <strong className="text-white/80">{LEGAL_OWNER}</strong> · {LEGAL_CITY}
-              <br />
-              Contacto:{" "}
+            <p className="mt-4 text-xs text-white/55">
+              {LEGAL_CITY} · Contacto:{" "}
               <a href={`mailto:${LEGAL_EMAIL}`} className="underline hover:text-[#7ac92b]">
                 {LEGAL_EMAIL}
               </a>
@@ -69,9 +67,19 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-10 border-t border-white/10 pt-6 text-xs leading-relaxed text-white/50">
+        <div className="mt-10 space-y-2 border-t border-white/10 pt-6 text-xs leading-relaxed text-white/55">
+          <p className="text-white/85">
+            Esta web es Propiedad de{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-semibold text-white underline decoration-[#7ac92b]/80 underline-offset-4 transition-colors hover:text-[#7ac92b]"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            .
+          </p>
           <p>
-            © {new Date().getFullYear()} {SITE_NAME} — Propiedad de {LEGAL_OWNER} ({LEGAL_CITY}). En calidad de Afiliado de Amazon,
+            © {new Date().getFullYear()} {SITE_NAME} ({LEGAL_CITY}). En calidad de Afiliado de Amazon,
             obtenemos ingresos por las compras adscritas que cumplen los requisitos aplicables sin coste adicional para ti.
             Los contenidos sobre hidratación deportiva y electrolitos tienen carácter informativo y no sustituyen el consejo médico profesional.
           </p>

@@ -18,6 +18,7 @@ export async function GET(
       { path: "/", priority: "1.0" },
       { path: "/calculadora-hidratacion/", priority: "0.9" },
       { path: "/sobre-nosotros/", priority: "0.6" },
+      { path: "/carlos-eden-lingan-borja/", priority: "0.7" },
       { path: "/contacto/", priority: "0.5" },
       { path: "/aviso-legal/", priority: "0.3" },
       { path: "/politica-de-privacidad/", priority: "0.3" },

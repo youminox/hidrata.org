@@ -9,7 +9,7 @@ export const ADSENSE_SLOT_IN_ARTICLE = "5970091293";
 export const ADSENSE_SLOT_DISPLAY = "5366266691";
 export const OG_DEFAULT_IMAGE = "/img/articulos/camelbak-vs-osprey-mochilas-hidratacion.webp";
 
-export const LEGAL_OWNER = "CARLOS LINGAN BORJA";
+export const LEGAL_OWNER = "CARLOS EDEN LINGAN BORJA";
 export const LEGAL_CITY = "Lima, Perú";
 export const LEGAL_EMAIL = "info@charlielingan.com";
 
