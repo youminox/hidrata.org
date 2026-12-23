@@ -46,8 +46,7 @@ export default function SobreNosotrosPage() {
 
       <h2>Transparencia de afiliados y nota informativa de salud</h2>
       <p>
-        Algunas guías incluyen enlaces de afiliado a Amazon España y Amazon Estados Unidos marcados con{" "}
-        <code>rel=&quot;nofollow sponsored&quot;</code>. Si decides comprar mediante estos enlaces, podemos recibir
+        Algunas guías incluyen enlaces de afiliado a Amazon España y Amazon Estados Unidos. Si decides comprar mediante estos enlaces, podemos recibir
         una pequeña comisión sin coste adicional para ti. Esto nunca condiciona nuestras recomendaciones ni altera
         los criterios técnicos (consulta el detalle en nuestro{" "}
         <Link href="/aviso-de-afiliados/">Aviso de Afiliados</Link>).
