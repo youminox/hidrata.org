@@ -57,6 +57,7 @@ export default function Footer() {
             </h3>
             <ul className="mt-3 space-y-2 text-sm">
               <li><Link href="/sobre-nosotros/" className="hover:text-[#7ac92b]">Sobre Nosotros y Metodología</Link></li>
+              <li><Link href="/mapa-del-sitio/" className="hover:text-[#7ac92b]">Mapa del Sitio</Link></li>
               <li><Link href="/contacto/" className="hover:text-[#7ac92b]">Contacto</Link></li>
               <li><Link href="/aviso-de-afiliados/" className="hover:text-[#7ac92b]">Aviso de Afiliados de Amazon</Link></li>
               <li><Link href="/aviso-legal/" className="hover:text-[#7ac92b]">Aviso Legal</Link></li>

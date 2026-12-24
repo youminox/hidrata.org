@@ -1,5 +1,5 @@
 import { getCategories, getCategory, getPublishedByCategory } from "@/lib/content";
-import { LAUNCH_DATE, PER_PAGE, SITE_URL } from "@/lib/site";
+import { LAUNCH_DATE, SITE_URL } from "@/lib/site";
 
 export const revalidate = 86400;
 
@@ -17,6 +17,7 @@ export async function GET(
     const staticPages = [
       { path: "/", priority: "1.0" },
       { path: "/calculadora-hidratacion/", priority: "0.9" },
+      { path: "/mapa-del-sitio/", priority: "0.8" },
       { path: "/sobre-nosotros/", priority: "0.6" },
       { path: "/carlos-eden-lingan-borja/", priority: "0.7" },
       { path: "/contacto/", priority: "0.5" },
@@ -33,12 +34,7 @@ export async function GET(
     }));
 
     for (const c of getCategories()) {
-      const pub = getPublishedByCategory(c.slug);
       urls.push({ loc: `${SITE_URL}/${c.slug}/`, lastmod: todayIso, priority: "0.85" });
-      const totalPages = Math.ceil(pub.length / PER_PAGE);
-      for (let p = 2; p <= totalPages; p++) {
-        urls.push({ loc: `${SITE_URL}/${c.slug}/page/${p}/`, lastmod: todayIso, priority: "0.6" });
-      }
     }
   } else {
     const cat = getCategory(clean);
