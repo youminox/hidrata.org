@@ -12,6 +12,7 @@ import {
   SITE_URL,
 } from "@/lib/site";
 import ChatWidgetLoader from "@/components/ChatWidgetLoader";
+import AmazonClickTracker from "./AmazonClickTracker";
 
 const outfit = Outfit({
   subsets: ["latin"],
@@ -125,6 +126,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="antialiased">
         {children}
         <ChatWidgetLoader />
+              <AmazonClickTracker />
       </body>
     </html>
   );
