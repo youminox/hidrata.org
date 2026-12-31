@@ -1,3 +1,5 @@
+import type { ArticleProduct } from "@/lib/content";
+
 export const AMAZON_TAG_US = "charlielingan-20";
 export const AMAZON_TAG_ES = "charlielingan-21";
 
@@ -9,7 +11,7 @@ export interface AmazonProductRecommendation {
   title: string;
   subtitle: string;
   features: string[];
-  categoryType: "pack" | "vest" | "bladder" | "flask" | "filter" | "electrolyte" | "care";
+  categoryType: "pack" | "vest" | "bladder" | "flask" | "bottle" | "filter" | "electrolyte" | "care";
   asinUS?: string;
   asinES?: string;
   queryUS: string;
@@ -143,4 +145,106 @@ export const DEFAULT_HYDRATION_CATALOG: Record<string, AmazonProductRecommendati
     queryUS: "hydration bladder cleaning kit brush dryer",
     ctaLabel: "Ver kit en Amazon",
   },
+  OWALA_FREESIP: {
+    id: "owala-freesip-24oz",
+    badge: "🧊 #1 Botella Gimnasio & Diario",
+    title: "Owala FreeSip — Botella Térmica de Acero Inoxidable (710 ml / 24 oz)",
+    subtitle: "Boquilla patentada FreeSip para beber a sorbos con pajita oculta o a trago directo, con cierre antifugas y 24 h de frío.",
+    features: [
+      "Doble pared al vacío de acero inoxidable libre de BPA",
+      "Tapa abatible con botón y asa de transporte abatible",
+      "Disponible en capacidades 710 ml (24 oz), 946 ml (32 oz) y 1.18 L (40 oz)",
+    ],
+    categoryType: "bottle",
+    queryES: "Owala FreeSip botella termica acero inoxidable 710ml",
+    queryUS: "Owala FreeSip insulated stainless steel water bottle 24oz",
+    ctaLabel: "Ver Owala en Amazon",
+  },
+  STANLEY_QUENCHER: {
+    id: "stanley-quencher-h20-40oz",
+    badge: "🔥 Icono Térmico 1.18 L",
+    title: "Stanley Quencher H2.0 FlowState — Vaso Térmico de Acero (1.18 L / 40 oz)",
+    subtitle: "Acero inoxidable 18/8 reciclado al 90%, tapa giratoria de 3 posiciones con pajita reutilizable y base compatible con portavasos.",
+    features: [
+      "Mantiene bebidas frías 11 h y con hielo hasta 48 h",
+      "Asa ergonómica de agarre cómodo y apto para lavavajillas",
+      "Disponible en múltiples colores y formatos 890 ml (30 oz) y 1.18 L (40 oz)",
+    ],
+    categoryType: "bottle",
+    queryES: "Stanley Quencher H2.0 FlowState vaso termico 1.18L",
+    queryUS: "Stanley Quencher H2.0 FlowState tumbler 40oz",
+    ctaLabel: "Ver Stanley en Amazon",
+  },
+  HYDRO_FLASK_WIDE: {
+    id: "hydro-flask-wide-32oz",
+    badge: "⛰️ Outdoor & Senderismo",
+    title: "Hydro Flask Wide Mouth Flex Cap — Botella Térmica (946 ml / 32 oz)",
+    subtitle: "Aislamiento TempShield de doble pared, acero 18/8 profesional sin sabor metálico y recubrimiento Color Last antideslizante.",
+    features: [
+      "Hasta 24 h fría y 12 h caliente sin condensación exterior",
+      "Boca ancha compatible con cubitos de hielo y filtros portátiles",
+      "Tapón Flex Cap 100% hermético y libre de BPA",
+    ],
+    categoryType: "bottle",
+    queryES: "Hydro Flask botella termica boca ancha 946ml 32oz",
+    queryUS: "Hydro Flask wide mouth flex cap water bottle 32oz",
+    ctaLabel: "Ver Hydro Flask en Amazon",
+  },
 };
+
+export const HOME_STAR_PRODUCTS: ArticleProduct[] = [
+  {
+    name: DEFAULT_HYDRATION_CATALOG.OWALA_FREESIP.title,
+    badge: DEFAULT_HYDRATION_CATALOG.OWALA_FREESIP.badge,
+    query: DEFAULT_HYDRATION_CATALOG.OWALA_FREESIP.queryES,
+    queryES: DEFAULT_HYDRATION_CATALOG.OWALA_FREESIP.queryES,
+    queryUS: DEFAULT_HYDRATION_CATALOG.OWALA_FREESIP.queryUS,
+    asinES: DEFAULT_HYDRATION_CATALOG.OWALA_FREESIP.asinES,
+    asinUS: DEFAULT_HYDRATION_CATALOG.OWALA_FREESIP.asinUS,
+    idealFor: "Gimnasio, oficina y uso diario sin derrames en mochila",
+    summary: DEFAULT_HYDRATION_CATALOG.OWALA_FREESIP.subtitle,
+    specs: {
+      Capacidad: "710 ml (24 oz) / 946 ml (32 oz)",
+      Material: "Acero inoxidable libre BPA",
+      Aislamiento: "Doble pared 24 h frío",
+      Cierre: "Boquilla FreeSip + tapa hermética",
+    },
+    pros: DEFAULT_HYDRATION_CATALOG.OWALA_FREESIP.features,
+  },
+  {
+    name: DEFAULT_HYDRATION_CATALOG.STANLEY_QUENCHER.title,
+    badge: DEFAULT_HYDRATION_CATALOG.STANLEY_QUENCHER.badge,
+    query: DEFAULT_HYDRATION_CATALOG.STANLEY_QUENCHER.queryES,
+    queryES: DEFAULT_HYDRATION_CATALOG.STANLEY_QUENCHER.queryES,
+    queryUS: DEFAULT_HYDRATION_CATALOG.STANLEY_QUENCHER.queryUS,
+    asinES: DEFAULT_HYDRATION_CATALOG.STANLEY_QUENCHER.asinES,
+    asinUS: DEFAULT_HYDRATION_CATALOG.STANLEY_QUENCHER.asinUS,
+    idealFor: "Jornadas largas, coche, escritorio y entrenamiento intenso",
+    summary: DEFAULT_HYDRATION_CATALOG.STANLEY_QUENCHER.subtitle,
+    specs: {
+      Capacidad: "1.18 L (40 oz) / 890 ml (30 oz)",
+      Material: "Acero 18/8 reciclado",
+      Aislamiento: "11 h frío · 48 h con hielo",
+      Tapa: "FlowState 3 posiciones + pajita",
+    },
+    pros: DEFAULT_HYDRATION_CATALOG.STANLEY_QUENCHER.features,
+  },
+  {
+    name: DEFAULT_HYDRATION_CATALOG.SAWYER_SQUEEZE.title,
+    badge: DEFAULT_HYDRATION_CATALOG.SAWYER_SQUEEZE.badge,
+    query: DEFAULT_HYDRATION_CATALOG.SAWYER_SQUEEZE.queryES,
+    queryES: DEFAULT_HYDRATION_CATALOG.SAWYER_SQUEEZE.queryES,
+    queryUS: DEFAULT_HYDRATION_CATALOG.SAWYER_SQUEEZE.queryUS,
+    asinES: DEFAULT_HYDRATION_CATALOG.SAWYER_SQUEEZE.asinES,
+    asinUS: DEFAULT_HYDRATION_CATALOG.SAWYER_SQUEEZE.asinUS,
+    idealFor: "Trekking, bikepacking, trail autosuficiente y kit de emergencia",
+    summary: DEFAULT_HYDRATION_CATALOG.SAWYER_SQUEEZE.subtitle,
+    specs: {
+      Filtración: "Fibra hueca 0.1 micras",
+      Peso: "~85 g ultraligero",
+      Rosca: "28 mm estándar + en línea",
+      Vida: "Retrolavable con jeringa",
+    },
+    pros: DEFAULT_HYDRATION_CATALOG.SAWYER_SQUEEZE.features,
+  },
+];

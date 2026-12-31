@@ -8,8 +8,10 @@ import ReadingProgress from "@/components/ReadingProgress";
 import SplitHeading from "@/components/SplitHeading";
 import OpenChatButton from "@/components/OpenChatButton";
 import ArticleCard from "@/components/ArticleCard";
+import AmazonAffiliateBox from "@/components/AmazonAffiliateBox";
 import HydrationCalculator from "@/components/home/HydrationCalculator";
 import { JsonLd } from "@/components/Breadcrumbs";
+import { HOME_STAR_PRODUCTS } from "@/lib/amazon";
 import {
   getCategories,
   getFeaturedVisualArticles,
@@ -209,6 +211,15 @@ export default function HomePage() {
         {/* Interactive Hydration Calculator */}
         <section id="calculadora" className="wrap py-16" data-reveal>
           <HydrationCalculator />
+        </section>
+
+        {/* Flagship Insulated Bottles & Filters Showcase (Amazon Creators API ES) */}
+        <section className="wrap pb-8">
+          <AmazonAffiliateBox
+            variant="showcase"
+            products={HOME_STAR_PRODUCTS}
+            heading="Botellas térmicas y filtros estrella en Amazon"
+          />
         </section>
 
         {/* 12 Indexable Silo Hubs Grid */}
